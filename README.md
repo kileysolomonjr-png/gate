@@ -26,3 +26,4 @@ ros2 run image_tools show /gate_mission/debug_image
 ```
 
 Tune parameters in the node via ROS params or modify HSV thresholds in the source.
+# gate
